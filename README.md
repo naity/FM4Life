@@ -8,7 +8,7 @@
 
 Getting started with a new bio foundation model usually means digging through papers, GitHub issues, and scattered notebooks just to write your first 10 lines of code.
 
-### FM4Life shortcuts that.
+### FM4Life bridges that gap.
 
 [![Skills](https://img.shields.io/badge/skills-15-4A9EFF?style=flat-square)](#skills)
 [![Domains](https://img.shields.io/badge/domains-6-7C3AED?style=flat-square)](#skills)
