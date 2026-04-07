@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 800 150" width="800" height="150">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a2236"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="150" fill="url(#bg)" rx="12"/>
+  <rect width="800" height="150" fill="none" stroke="#21262d" stroke-width="1" rx="12"/>
+
+  <!-- ── Axolotl mascot ─────────────────────────────────── -->
+
+  <!-- Left gills (drawn behind head) — gentle sway -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="-3,50,58; 3,50,58; -3,50,58" dur="4s" repeatCount="indefinite"/>
+
+    <!-- Stalk 1 — tall, blue -->
+    <path d="M 55,52 Q 44,25 38,8"   stroke="#3B82F6" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+    <path d="M 46,30 Q 36,24 28,18"  stroke="#60A5FA" stroke-width="3"   fill="none" stroke-linecap="round"/>
+    <path d="M 50,40 Q 40,36 32,32"  stroke="#60A5FA" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Stalk 2 — purple -->
+    <path d="M 48,56 Q 28,38 16,20"  stroke="#8B5CF6" stroke-width="5"   fill="none" stroke-linecap="round"/>
+    <path d="M 33,39 Q 22,34 14,30"  stroke="#A78BFA" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Stalk 3 — cyan -->
+    <path d="M 42,66 Q 22,56 8,46"   stroke="#06B6D4" stroke-width="4"   fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right gills (mirror) — opposite sway phase -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="3,104,58; -3,104,58; 3,104,58" dur="4.5s" repeatCount="indefinite"/>
+
+    <path d="M 99,52 Q 110,25 116,8"    stroke="#3B82F6" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+    <path d="M 108,30 Q 118,24 126,18"  stroke="#60A5FA" stroke-width="3"   fill="none" stroke-linecap="round"/>
+    <path d="M 104,40 Q 114,36 122,32"  stroke="#60A5FA" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <path d="M 106,56 Q 126,38 138,20"  stroke="#8B5CF6" stroke-width="5"   fill="none" stroke-linecap="round"/>
+    <path d="M 121,39 Q 132,34 140,30"  stroke="#A78BFA" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+    <path d="M 112,66 Q 132,56 146,46"  stroke="#06B6D4" stroke-width="4"   fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Head -->
+  <ellipse cx="77" cy="90" rx="44" ry="38" fill="#F0E6FF"/>
+
+  <!-- Eyes -->
+  <circle cx="60" cy="82" r="10" fill="white"/>
+  <circle cx="62" cy="82" r="6.5" fill="#1e1b4b"/>
+  <circle cx="65" cy="79" r="2.5" fill="white"/>
+
+  <circle cx="94" cy="82" r="10" fill="white"/>
+  <circle cx="92" cy="82" r="6.5" fill="#1e1b4b"/>
+  <circle cx="89" cy="79" r="2.5" fill="white"/>
+
+  <!-- Nostrils -->
+  <circle cx="72" cy="96" r="1.5" fill="#d4c0e8"/>
+  <circle cx="82" cy="96" r="1.5" fill="#d4c0e8"/>
+
+  <!-- Smile -->
+  <path d="M 63,102 Q 77,112 91,102" stroke="#c084fc" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Cheek blush -->
+  <ellipse cx="46" cy="96" rx="7" ry="4" fill="#f9a8d4" opacity="0.3"/>
+  <ellipse cx="108" cy="96" rx="7" ry="4" fill="#f9a8d4" opacity="0.3"/>
+
+  <!-- ── Text ────────────────────────────────────────────── -->
+
+  <line x1="158" y1="22" x2="158" y2="128" stroke="#21262d" stroke-width="1"/>
+
+  <text x="178" y="63"
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="44" font-weight="700" fill="#ffffff" letter-spacing="-0.5">FM4Life</text>
+
+  <text x="179" y="91"
+        font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="15" fill="#8b949e">Skills for Life Science Foundation Models</text>
+
+</svg>

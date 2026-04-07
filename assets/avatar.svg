@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a2236"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" fill="url(#bg)" rx="24"/>
+  <rect width="200" height="200" fill="none" stroke="#21262d" stroke-width="1" rx="24"/>
+
+  <!-- Left gills — gentle sway -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="-3,65,75; 3,65,75; -3,65,75" dur="4s" repeatCount="indefinite"/>
+
+    <!-- Stalk 1 — tall, blue -->
+    <path d="M 72,68 Q 58,32 50,10"   stroke="#3B82F6" stroke-width="7"   fill="none" stroke-linecap="round"/>
+    <path d="M 60,38 Q 46,30 36,23"   stroke="#60A5FA" stroke-width="4"   fill="none" stroke-linecap="round"/>
+    <path d="M 65,50 Q 52,44 42,39"   stroke="#60A5FA" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Stalk 2 — purple -->
+    <path d="M 62,74 Q 36,50 20,28"   stroke="#8B5CF6" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+    <path d="M 42,52 Q 28,44 18,39"   stroke="#A78BFA" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Stalk 3 — cyan -->
+    <path d="M 55,84 Q 28,72 10,58"   stroke="#06B6D4" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right gills (mirror) — opposite sway phase -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="3,135,75; -3,135,75; 3,135,75" dur="4.5s" repeatCount="indefinite"/>
+
+    <path d="M 128,68 Q 142,32 150,10"  stroke="#3B82F6" stroke-width="7"   fill="none" stroke-linecap="round"/>
+    <path d="M 140,38 Q 154,30 164,23"  stroke="#60A5FA" stroke-width="4"   fill="none" stroke-linecap="round"/>
+    <path d="M 135,50 Q 148,44 158,39"  stroke="#60A5FA" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <path d="M 138,74 Q 164,50 180,28"  stroke="#8B5CF6" stroke-width="6.5" fill="none" stroke-linecap="round"/>
+    <path d="M 158,52 Q 172,44 182,39"  stroke="#A78BFA" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <path d="M 145,84 Q 172,72 190,58"  stroke="#06B6D4" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="118" rx="58" ry="50" fill="#F0E6FF"/>
+
+  <!-- Eyes -->
+  <circle cx="78" cy="108" r="13" fill="white"/>
+  <circle cx="80" cy="108" r="8"  fill="#1e1b4b"/>
+  <circle cx="83" cy="105" r="3"  fill="white"/>
+
+  <circle cx="122" cy="108" r="13" fill="white"/>
+  <circle cx="120" cy="108" r="8"  fill="#1e1b4b"/>
+  <circle cx="117" cy="105" r="3"  fill="white"/>
+
+  <!-- Nostrils -->
+  <circle cx="93"  cy="124" r="2" fill="#d4c0e8"/>
+  <circle cx="107" cy="124" r="2" fill="#d4c0e8"/>
+
+  <!-- Smile -->
+  <path d="M 82,132 Q 100,145 118,132" stroke="#c084fc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Cheek blush -->
+  <ellipse cx="62"  cy="125" rx="9" ry="5" fill="#f9a8d4" opacity="0.3"/>
+  <ellipse cx="138" cy="125" rx="9" ry="5" fill="#f9a8d4" opacity="0.3"/>
+
+</svg>
