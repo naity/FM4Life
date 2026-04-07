@@ -6,15 +6,17 @@
 
 <div align="center">
 
-Getting started with a new bio foundation model usually means digging through papers, GitHub issues, and scattered notebooks just to write your first 10 lines of code. **FM4Life shortcuts that.**
+Getting started with a new bio foundation model usually means digging through papers, GitHub issues, and scattered notebooks just to write your first 10 lines of code.
 
-15 skills across protein language models, structure prediction, protein design, molecular docking, genomics, and single-cell biology — each bundling installation, API reference, input/output formats, common gotchas, and working scripts so your AI coding agent can pick up any model instantly.
+### FM4Life shortcuts that.
 
 [![Skills](https://img.shields.io/badge/skills-15-4A9EFF?style=flat-square)](#skills)
 [![Domains](https://img.shields.io/badge/domains-6-7C3AED?style=flat-square)](#skills)
 [![License](https://img.shields.io/badge/license-MIT-22c55e?style=flat-square)](LICENSE)
 
 </div>
+
+15 skills across **protein language models**, **structure prediction**, **protein design**, **molecular docking**, **genomics**, and **single-cell biology** — each bundling installation, API reference, input/output formats, common gotchas, and working scripts so your AI coding agent can pick up any model instantly.
 
 ---
 
