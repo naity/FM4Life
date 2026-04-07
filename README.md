@@ -8,7 +8,7 @@
 
 Getting started with a new bio foundation model usually means digging through papers, GitHub issues, and scattered notebooks just to write your first 10 lines of code. **FM4Life shortcuts that.**
 
-Each skill bundles installation, API reference, input/output formats, common gotchas, and working scripts for one model — so your AI coding agent can pick it up instantly.
+15 skills across protein language models, structure prediction, protein design, molecular docking, genomics, and single-cell biology — each bundling installation, API reference, input/output formats, common gotchas, and working scripts so your AI coding agent can pick up any model instantly.
 
 [![Skills](https://img.shields.io/badge/skills-15-4A9EFF?style=flat-square)](#skills)
 [![Domains](https://img.shields.io/badge/domains-6-7C3AED?style=flat-square)](#skills)
@@ -20,11 +20,11 @@ Each skill bundles installation, API reference, input/output formats, common got
 
 ## How it works
 
-Tell your agent what you want to do. It reads the skill and handles the rest — installation quirks, CLI flags, confidence score interpretation, output parsing, all of it.
+Tell your agent what you want to do. It reads the skill and handles the rest — installation, model selection, batching, output parsing, all of it.
 
-> **You:** "Dock ibuprofen against my COX-2 structure."
+> **You:** "Embed these 500 protein sequences and cluster them by similarity."
 >
-> Agent loads the `diffdock` skill — learns it needs conda (not pip), knows the CLI flags, understands that the confidence score predicts **pose accuracy** not binding affinity — writes and runs the docking command — returns ranked binding poses.
+> Agent loads the `esm2` skill — picks the right model size, extracts per-sequence embeddings, handles batching and GPU memory — returns embeddings ready for clustering.
 
 Each skill follows the same structure:
 
